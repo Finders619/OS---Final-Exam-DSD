@@ -1,0 +1,74 @@
+body {     
+    margin: 0; 
+    font-family: Arial, sans-serif;     
+    background-color: #f4f4f4;     
+    color: #222222; 
+} 
+ 
+header, footer {     
+    padding: 16px; 
+    background-color: #17365d;     
+    color: white; 
+} 
+ 
+.account-section {     
+    padding: 20px; 
+} 
+ 
+.account-panel {     
+    max-width: 500px;     
+    margin: auto;     
+    padding: 20px; 
+    background-color: white;
+} 
+
+.form-group { 
+    margin-bottom: 16px; 
+} 
+ 
+label { 
+    display: block;     
+    margin-bottom: 4px; 
+    font-weight: bold; 
+} 
+ 
+input {     
+    width: 100%; 
+    padding: center; 
+    
+} 
+ 
+button { 
+    padding: 10px 16px; 
+} 
+
+/* 1. Unvisited link */
+a:link {
+  color: #ff0101;
+}
+
+/* 2. Visited link (restricted to color properties for privacy) */
+a:visited {
+  color: #551a8b;
+}
+
+/* 3. Keyboard focus (crucial for accessibility) */
+a:focus {
+  outline: 2px solid #353d45;
+  outline-offset: 2px;
+}
+
+/* 4. Mouse hover */
+a:hover {
+  color: #004499;
+  text-decoration: underline;
+}
+
+/* 5. Active (the moment it is clicked) */
+a:active {
+  color: #cc0000;
+}
+
+#footer_colour{
+    color: #FFFF
+}
